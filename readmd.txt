@@ -1,0 +1,26 @@
+# Cyber Security Internship – Task 8
+## SQL Injection Practical Exploitation
+
+### Objective
+To understand SQL Injection vulnerabilities and learn how attackers can extract database information from insecure web applications.
+
+### Tools Used
+- SQLMap
+- Kali Linux / Browser
+
+### Steps Performed
+1. Identified possible injectable input fields
+2. Tested parameters for SQL Injection vulnerability
+3. Enumerated database names
+4. Extracted tables from database
+5. Retrieved sample user data
+6. Analyzed security impact
+7. Suggested prevention techniques
+
+### Outcome
+Learned how SQL Injection attacks work, their risks, and how to secure applications against them.
+
+### Files Included
+- Report.pdf
+- Screenshots/
+- README.md
